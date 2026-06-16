@@ -1,5 +1,5 @@
-const USERNAME = "admin";
-const PASSWORD = "admin123";
+const USERNAME = "username";
+const PASSWORD = "password";
 
 export function checkLogin(username, password) {
   return username === USERNAME && password === PASSWORD;

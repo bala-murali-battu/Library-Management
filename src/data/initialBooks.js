@@ -23,4 +23,12 @@ export const initialBooks = [
     totalCopies: 6,
     availableCopies: 6,
   },
+  {
+    id: "4",
+    title: "The Silent Patient ",
+    author: "Alex Michaelides",
+    category: "Psychological Thriller",
+    totalCopies: 10,
+    availableCopies: 8,
+  },
 ];
