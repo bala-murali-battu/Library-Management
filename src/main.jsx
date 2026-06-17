@@ -5,9 +5,9 @@ import App from "./App";
 import "./styles.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <React.StrictMode>
-    <BrowserRouter>
+  <React.StrictMode >
+    <BrowserRouter basename="/Library-Management" >
       <App />
-    </BrowserRouter>
-  </React.StrictMode>
+    </BrowserRouter> 
+  </React.StrictMode >
 );
